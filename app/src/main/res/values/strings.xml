@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Física &amp; Química</string>
+    <string name="app_tagline">Fórmulas na palma da mão</string>
+    <string name="menu_title">Escolha um exercício</string>
+    <string name="calculate">Calcular</string>
+    <string name="back_to_menu">Voltar ao menu</string>
+    <string name="result_placeholder">O resultado aparecerá aqui.</string>
+    <string name="menu_speed">1. Velocidade  |  v = d / t</string>
+    <string name="menu_force">2. Força  |  F = m × a</string>
+    <string name="menu_kinetic_energy">3. Energia cinética  |  E = mv² / 2</string>
+    <string name="menu_fahrenheit_to_celsius">4. Fahrenheit para Celsius</string>
+    <string name="menu_celsius_to_fahrenheit">5. Celsius para Fahrenheit</string>
+    <string name="menu_volume">6. Paralelepípedo  |  V = a × b × c</string>
+    <string name="menu_torricelli">7. Equação de Torricelli</string>
+    <string name="menu_dilution">8. Diluição  |  C₁V₁ = C₂V₂</string>
+    <string name="speed_title">Velocidade média (v = distância / tempo)</string>
+    <string name="distance_hint">Distância</string>
+    <string name="time_hint">Tempo (diferente de zero)</string>
+    <string name="force_title">Força (F = massa × aceleração)</string>
+    <string name="mass_hint">Massa</string>
+    <string name="acceleration_hint">Aceleração</string>
+    <string name="kinetic_energy_title">Energia cinética (E = massa × velocidade² / 2)</string>
+    <string name="velocity_hint">Velocidade</string>
+    <string name="fahrenheit_to_celsius_title">Fahrenheit para Celsius (C = 5 × (F - 32) / 9)</string>
+    <string name="fahrenheit_hint">Temperatura em Fahrenheit (°F)</string>
+    <string name="celsius_to_fahrenheit_title">Celsius para Fahrenheit (F = (9 × C + 160) / 5)</string>
+    <string name="celsius_hint">Temperatura em Celsius (°C)</string>
+    <string name="volume_title">Volume do paralelepípedo (V = a × b × c)</string>
+    <string name="length_hint">Comprimento (a)</string>
+    <string name="width_hint">Largura (b)</string>
+    <string name="height_hint">Altura (c)</string>
+    <string name="torricelli_title">Torricelli (v² = v₀² + 2 × a × Δs)</string>
+    <string name="initial_velocity_hint">Velocidade inicial (v₀)</string>
+    <string name="displacement_hint">Deslocamento (Δs)</string>
+    <string name="dilution_title">Diluição (C₁ × V₁ = C₂ × V₂)</string>
+    <string name="dilution_instruction">Preencha três valores e deixe em branco aquele que deseja calcular.</string>
+    <string name="initial_concentration_hint">Concentração inicial (C₁)</string>
+    <string name="initial_volume_hint">Volume inicial (V₁)</string>
+    <string name="final_concentration_hint">Concentração final (C₂)</string>
+    <string name="final_volume_hint">Volume final (V₂)</string>
+</resources>

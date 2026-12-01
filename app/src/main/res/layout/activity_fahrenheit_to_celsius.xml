@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0F7FA">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <ImageView android:layout_width="56dp" android:layout_height="56dp" android:contentDescription="@string/app_name" android:src="@drawable/ic_science" />
+        <Button android:id="@+id/btnBack" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back_to_menu" android:textAllCaps="false" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fahrenheit_to_celsius_title" android:textColor="#006064" android:textSize="22sp" android:textStyle="bold" />
+        <EditText android:id="@+id/input1" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/fahrenheit_hint" android:inputType="numberDecimal|numberSigned" />
+        <Button android:id="@+id/btnCalculate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calculate" />
+        <TextView android:id="@+id/txtResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="@string/result_placeholder" android:textColor="#172B4D" android:textSize="18sp" />
+    </LinearLayout>
+</ScrollView>
