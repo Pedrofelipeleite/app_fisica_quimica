@@ -20,3 +20,9 @@ O menu oferece velocidade, força, energia cinética, conversões Fahrenheit/Cel
 - `app/src/main/res/layout/`: layouts XML do splash, menu e exercícios.
 - `app/src/main/res/drawable/ic_science.xml`: ícone vetorial local.
 - `app/src/main/AndroidManifest.xml`: registro de activities e launcher.
+
+## Documentação e capturas
+
+- [Documentação completa em PDF](docs/DOCUMENTACAO_EXERCICIOS.pdf): inclui os XMLs e códigos Kotlin, exemplos executados e evidências do aplicativo no celular.
+- [Versão HTML da documentação](docs/DOCUMENTACAO_EXERCICIOS.html): documento editável, com as capturas incorporadas.
+- `docs/screenshots/`: capturas reais da splash, menu e resultados dos oito exercícios.
